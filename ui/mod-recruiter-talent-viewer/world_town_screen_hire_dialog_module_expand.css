@@ -1,0 +1,96 @@
+
+.world-town-screen > .l-hire-dialog-container .additional-background-panel
+{
+    width:32.0rem;
+    margin:auto;
+    overflow: hidden;
+}
+
+.world-town-screen > .l-hire-dialog-container .additional-background-panel .attribute-row
+{
+    width:100%;
+    height: 2.7rem;
+    margin:auto;
+    overflow:hidden;
+}
+
+.world-town-screen > .l-hire-dialog-container .additional-background-panel .attribute-row .attrib-progress-bar-container
+{
+    width:50%;
+
+    position: relative;
+    float:left;
+    overflow:hidden;
+}
+
+.world-town-screen > .l-hire-dialog-container .additional-background-panel .attribute-row .attrib-progress-bar-container .l-attrib-icon-container img
+{
+    width:2.5rem;
+    height:2.5rem;
+}
+
+.world-town-screen > .l-hire-dialog-container .additional-background-panel .attribute-row .attrib-progress-bar-container .l-attrib-icon-container
+{
+    float:left;
+
+    left: 0;
+    width:2.5rem;
+    height:2.5rem;
+}
+
+.world-town-screen > .l-hire-dialog-container .additional-background-panel .attribute-row .attrib-progress-bar-container .r-attrib-progressbar-container
+{
+    float:left;
+
+    width:13.5rem;
+    height:2.2rem;
+    margin:auto;
+    margin-top:0.1rem;
+    overflow:hidden;
+
+    background-image: url("coui://gfx/ui/skin/bar_empty.png");
+    background-repeat: no-repeat;
+    background-size: 12.5rem 2.2rem;
+}
+
+.world-town-screen > .l-hire-dialog-container .additional-background-panel .attribute-row .attrib-progress-bar-container .attrib-progressbar
+{
+
+    width   : 100%;
+    height  : 2.0rem;
+    z-index : 1;
+    margin-top: 0.1rem;
+
+    overflow:hidden;
+
+    background-image: url("coui://gfx/ui/skin/bar_fill_action.png");
+    background-repeat: no-repeat;
+    background-size: 12.5rem 2.0rem;
+	opacity: 0.8;
+}
+
+.world-town-screen > .l-hire-dialog-container .additional-background-panel .attribute-row .attrib-progress-bar-container .attrib-progress-text
+{
+    position:absolute;
+    top:-0.2rem;
+    left:1.0rem;
+
+    width:100%;
+    text-align: center;
+    
+    z-index : 2;
+    overflow:hidden;
+}
+
+.world-town-screen > .l-hire-dialog-container .additional-background-panel .attribute-row .attrib-progress-bar-container .talent
+{    
+    position:absolute;
+    top: -0.5rem;
+    left:2.5rem;
+
+    width: 3.6rem;
+    height: 1.8rem;
+
+    z-index : 10;
+    overflow:hidden;
+}
